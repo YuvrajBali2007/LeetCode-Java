@@ -15,6 +15,7 @@ My Java solutions to LeetCode and DSA problems
 | [0410-split-array-largest-sum](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0455-assign-cookies) |
+| [0496-next-greater-element-i](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 | [0860-lemonade-change](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0860-lemonade-change) |
 | [1004-max-consecutive-ones-iii](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -26,6 +27,7 @@ My Java solutions to LeetCode and DSA problems
 | [0003-longest-substring-without-repeating-characters](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0229-majority-element-ii](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0424-longest-repeating-character-replacement) |
+| [0496-next-greater-element-i](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 ## Math
 |  |
 | ------- |
@@ -119,6 +121,7 @@ My Java solutions to LeetCode and DSA problems
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0020-valid-parentheses) |
+| [0496-next-greater-element-i](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -127,4 +130,8 @@ My Java solutions to LeetCode and DSA problems
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/3360-stone-removal-game) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->

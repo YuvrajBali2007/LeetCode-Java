@@ -16,6 +16,7 @@ My Java solutions to LeetCode and DSA problems
 | [0435-non-overlapping-intervals](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0503-next-greater-element-ii) |
 | [0860-lemonade-change](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0860-lemonade-change) |
 | [1004-max-consecutive-ones-iii](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -122,6 +123,7 @@ My Java solutions to LeetCode and DSA problems
 | ------- |
 | [0020-valid-parentheses](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0503-next-greater-element-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -134,4 +136,5 @@ My Java solutions to LeetCode and DSA problems
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/YuvrajBali2007/LeetCode-Java/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
